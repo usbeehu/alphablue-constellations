@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="generic">
-  <id>com.system76.CosmicThemeBundle.alphablue</id>
+  <id>hu.usbee.constellations.alphablue-light</id>
   <name>Alphablue Light</name>
   <summary>Cosmic theme bundle</summary>
   <description>
@@ -14,6 +14,6 @@
     <value key="x-cosmic-slug">alphablue-light</value>
     <value key="x-cosmic-mode">light</value>
     <value key="x-cosmic-parts">Theme,Builder,Background</value>
-    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.alphablue.wallpapers",kind:Wallpaper,path:"data/cosmic/alphablue-light/wallpapers",name:"alphablue-light"),(id:"com.system76.CosmicThemeBundle.alphablue.icons",kind:IconTheme,path:"data/icons/com.system76.CosmicThemeBundle.alphablue.icons",name:"oxygen"),(id:"com.system76.CosmicThemeBundle.alphablue.fonts.fira-sans",kind:Font,path:"data/fonts/com.system76.CosmicThemeBundle.alphablue.fonts.fira-sans",name:"Fira Sans"),(id:"com.system76.CosmicThemeBundle.alphablue.fonts.fira-mono",kind:Font,path:"data/fonts/com.system76.CosmicThemeBundle.alphablue.fonts.fira-mono",name:"Fira Mono")]</value>
+    <value key="x-cosmic-assets">[(id:"hu.usbee.constellations.alphablue-light.wallpapers",kind:Wallpaper,path:"data/cosmic/alphablue-light/wallpapers",name:"alphablue-light"),(id:"hu.usbee.constellations.alphablue-light.icons",kind:IconTheme,path:"data/icons/hu.usbee.constellations.alphablue-light.icons",name:"com.system76.CosmicThemeBundle.alphablue.icons"),(id:"hu.usbee.constellations.alphablue-light.cursors",kind:CursorTheme,path:"data/icons/hu.usbee.constellations.alphablue-light.cursors",name:"oxy-blue")]</value>
   </custom>
 </component>
